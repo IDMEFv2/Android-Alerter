@@ -56,7 +56,7 @@ public class MainActivity2 extends AppCompatActivity {
 
     public void InitializeSpinnerCategory() {
         Spinner spinner = findViewById(R.id.category_val);
-        String[] items = {"Phone", "Car", "Motorcycle", "Bike", "Truck" };
+        String[] items = { "Logistics.Vehicles", "Logistics.SpecialVehicles", "Undetermined","Bike", "Truck" };
         ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_spinner_item, items);
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
         spinner.setAdapter(adapter);

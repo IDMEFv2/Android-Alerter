@@ -4,7 +4,7 @@ import android.app.Application;
 
 public class MyApp extends Application {
     private String user = "John Doe";
-    private String url = "http://141.95.158.49/api_idmefv2/";
+    private String url = "https://demo.idmefv2.org/api_idmefv2/";
     private String login = "idmefv2";
     private String password = "idmefv2";
     private Integer user_category = 0;
@@ -81,7 +81,7 @@ public class MyApp extends Application {
     }
 
     public String getUserCategory() {
-        String[] items = {"Phone", "Car", "Motorcycle", "Bike", "Truck" };
+        String[] items = {"Logistics.Vehicles", "Logistics.SpecialVehicles", "Undetermined", "Bike", "Truck" };
         return items[user_category];
     }
 
@@ -119,13 +119,13 @@ public class MyApp extends Application {
 
     public String getJSONLoc() {
         if (latitude != "Unknown")
-            return ",         \"Location\": \"" + latitude + ", " + longitude + "\"\n";
+            return ",         \"GeoLocation\": \"" + latitude + ", " + longitude + "\"\n";
         return "";
     }
 
     public String getJSONUser() {
         if ( user != "")
-            return ",         \"User\": \"" + user + "\"\n";
+            return ",         \"Name\": \"" + user + "\"\n";
         return "";
     }
 
